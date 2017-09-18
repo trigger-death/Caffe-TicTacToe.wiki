@@ -1,6 +1,8 @@
 # **Settings**
 Settings for `tictactoe_play` can be modified within `settings.txt` or in-game while settings for `tictactoe_train` can only be modified in `settings.txt`.
 
+![Settings Window](https://i.imgur.com/gDy5BlJ.png)
+
 ## Settings File
 The `settings.txt` file in the same directory as the executables is used for both `tictactoe_train` and `tictactoe_play`.
 

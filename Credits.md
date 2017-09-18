@@ -1,5 +1,5 @@
 # **Credits**
-Below are all the resources used to create Caffe-TicTacToe.
+Below are all the resources used to create Caffe Tic-Tac-Toe.
 
 ### Libraries Used
 

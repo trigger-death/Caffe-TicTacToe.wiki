@@ -2,7 +2,7 @@
 
 ![Window Preview](https://i.imgur.com/RCzNfYk.png)
 
-Just an example of teaching a neural network to play tic-tac-toe.
+An example of teaching a neural network to play tic-tac-toe.
 
 ***
 

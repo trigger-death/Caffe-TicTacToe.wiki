@@ -1,6 +1,8 @@
 # **Settings**
 Settings for `tictactoe_play` can be modified within `settings.txt` or in-game while settings for `tictactoe_train` can only be modified in `settings.txt`.
 
+### [Here is the settings.txt used in the project](https://github.com/trigger-death/Caffe-TicTacToe/blob/master/settings.txt)
+
 ![Settings Window](https://i.imgur.com/gDy5BlJ.png)
 
 ## Settings File
